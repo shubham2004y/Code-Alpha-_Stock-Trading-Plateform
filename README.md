@@ -41,7 +41,7 @@ Before you begin, ensure you have met the following requirements:
 ### 1. Database Setup
 Ensure your MySQL server is running. By default, the application expects the following credentials, but you can change them in `application.properties`:
 - **Username:** `root`
-- **Password:** `Manish@20`
+
 *(The backend will automatically create the `stock_trading_db` database and all necessary tables when it boots up).*
 
 ### 2. Backend Setup
